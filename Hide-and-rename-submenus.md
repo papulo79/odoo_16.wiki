@@ -6,14 +6,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
 
-        <!-- Renombrar opción de submenú -->
+        <!-- Archivo el menú  -->
         <record id="pos_loyalty.menu_gift_ewallet_type_config" model="ir.ui.menu">
-                <field name="name">Vouchers</field>
-        </record>        
-        <!-- Ocultar una opción de un submenú -->
-        <record id="pos_loyalty.menu_discount_loyalty_type_config" model="ir.ui.menu">
                 <field name="active">0</field>
         </record>
         
+        <!-- Creo uno nuevo igual, con nuevo id  -->
+        <menuitem
+                id="menu_gift_ewallet_type_config2"
+                action="loyalty.loyalty_program_gift_ewallet_action"
+                name="Vouchers"
+                parent="point_of_sale.pos_config_menu_catalog"
+                groups="point_of_sale.group_pos_manager"
+                sequence="93"
+        />
+
+        <!-- Archivo el menú para que no se vea en la lista  -->
+        <record id="pos_loyalty.menu_discount_loyalty_type_config" model="ir.ui.menu">
+                <field name="active">0</field>
+        </record>
+
 </odoo>
 `
