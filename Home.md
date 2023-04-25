@@ -1,6 +1,8 @@
 Odoo tips
 
-* Models
-* Views
-* Menus
-* Frontend
+1. Models
+   1. [Fields - default lambda function and inherit and extend](https://github.com/papulo79/odoo_16/wiki/Inherit-model---extend-method-and-create-default-function-for-field) 
+1. Views
+1. Menus
+   1. 
+1. Frontend
