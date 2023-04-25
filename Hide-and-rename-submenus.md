@@ -1,3 +1,7 @@
+1. Go to the modules and look for the id.
+1. Create a new file and add the redord linked to the id [module_name].[menu_id]
+1. Add it to the manifest
+
 `<?xml version="1.0" encoding="utf-8"?>
 <odoo>
 
