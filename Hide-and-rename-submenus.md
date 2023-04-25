@@ -2,7 +2,8 @@
 1. Create a new file and add the redord linked to the id [module_name].[menu_id]
 1. Add it to the manifest
 
-`<?xml version="1.0" encoding="utf-8"?>
+`
+<?xml version="1.0" encoding="utf-8"?>
 <odoo>
 
         <!-- Renombrar opción de submenú -->
@@ -14,4 +15,5 @@
                 <field name="active">0</field>
         </record>
         
-</odoo>`
+</odoo>
+`
