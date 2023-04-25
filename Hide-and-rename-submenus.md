@@ -1,0 +1,13 @@
+`<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+        <!-- Renombrar opción de submenú -->
+        <record id="pos_loyalty.menu_gift_ewallet_type_config" model="ir.ui.menu">
+                <field name="name">Vouchers</field>
+        </record>        
+        <!-- Ocultar una opción de un submenú -->
+        <record id="pos_loyalty.menu_discount_loyalty_type_config" model="ir.ui.menu">
+                <field name="active">0</field>
+        </record>
+        
+</odoo>`
