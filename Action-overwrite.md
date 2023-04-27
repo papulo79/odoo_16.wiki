@@ -1,9 +1,9 @@
 I want to change the name displayed in the views loaded from an action, in this case launched from a menu option.
-1- Create a new view with new ID
-2- Change the "name" value (ex: Vouchers)
-3- Add a <menuitem> pointing to that action.
-4- Don't forget to hide the menu option that you want to replace.
-5- Create a [uninstall_hook](https://github.com/papulo79/odoo_16/wiki/Uninstall-hook) that restore menus after module uninstall 
+1. Create a new view with new ID
+2. Change the "name" value (ex: Vouchers)
+3. Add a <menuitem> pointing to that action.
+4. Don't forget to hide the menu option that you want to replace.
+5. Create a [uninstall_hook](https://github.com/papulo79/odoo_16/wiki/Uninstall-hook) that restore menus after module uninstall 
 
 ```
 <?xml version="1.0" encoding="utf-8" ?>
