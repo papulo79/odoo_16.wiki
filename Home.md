@@ -8,3 +8,5 @@ Odoo tips
 1. Menus
    1. [Rename and hide](https://github.com/papulo79/odoo_16/wiki/Hide-and-rename-submenus)
 1. Frontend
+1. Miscelanea
+
