@@ -10,4 +10,6 @@ Odoo tips
 1. Frontend
 1. Miscelanea
    1. [Translation strings](https://github.com/papulo79/odoo_16/wiki/Translations)
+   1. [Debug tips](https://github.com/papulo79/odoo_16/wiki/DEBUG-TIPS)
+
 
